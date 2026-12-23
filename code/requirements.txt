@@ -1,0 +1,8 @@
+zstandard
+openpyxl
+torch
+transformers
+scikit-learn
+numpy
+huggingface_hub
+scipy
